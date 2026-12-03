@@ -1,0 +1,14 @@
+{
+  "slug": "BruckRyserChowla",
+  "issue": "TuriMath/bruck-ryser-chowla-theorem#1",
+  "tier": 3,
+  "source": "Bruck–Ryser 1949; Chowla–Ryser 1950 (Wikipedia, Bruck–Ryser–Chowla theorem, lead)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Nat.sum_four_squares", "Matrix.det_one_add_mul_comm", "Matrix.mul_nonsing_inv", "Matrix.det_mul", "Rat.isSquare_intCast_iff", "Finset.sum_range_succ"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Classical Chowla–Ryser proof, no Hasse–Minkowski. Incidence matrix N over Q with N Nᵀ = (k-λ)I + λJ; det N² = (k-λ)^(v-1) k² gives the even case. Odd case: Lagrange four squares give a block-diagonal rational map Q with |Qy|² = (k-λ)|y|²; a sign-by-sign elimination lemma (induction, no determinants) finds a rational point with x_i = ±u_i, leaving x² = (k-λ)y² ± λz² in rationals, then clear denominators. v ≡ 1 and v ≡ 3 mod 4 handled separately (the latter pads one variable). Everything ℕ-indexed to avoid Fin arithmetic."
+}

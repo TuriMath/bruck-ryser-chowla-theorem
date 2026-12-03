@@ -2,3 +2,5 @@
 import Theorems.BruckRyserChowla.A
 import Theorems.BruckRyserChowla.B
 import Theorems.BruckRyserChowla.Equiv
+import Theorems.BruckRyserChowla.Core
+import Theorems.BruckRyserChowla.Proof
