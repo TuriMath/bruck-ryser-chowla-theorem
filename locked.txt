@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+54519ba56c8531121577510d519fe35ff07ab213083224d6a66ed843407a7866  Theorems/BruckRyserChowla/A.lean
+01feb954f3ccaf09e71fd479232af5159f319a6646456e61488901994de9ebd0  Theorems/BruckRyserChowla/B.lean
+52bd62e4dbe9ea4dd6a1f661987bba9c5326ccead148b6f2eb3acb3eb410dc06  Theorems/BruckRyserChowla/Equiv.lean
